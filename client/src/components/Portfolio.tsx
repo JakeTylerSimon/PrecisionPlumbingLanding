@@ -3,34 +3,34 @@ import { useScrollAnimation } from "@/hooks/useScrollAnimation";
 
 const projects = [
   {
-    title: "Beverly Hills Bathroom Remodel",
-    description: "Complete luxury bathroom renovation with marble tile and custom fixtures",
-    image: "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600"
+    title: "Beverly Hills Marble Flooring",
+    description: "Luxury marble tile flooring installation with precision cutting and sealing",
+    image: "https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600"
   },
   {
-    title: "West LA Kitchen Backsplash",
-    description: "Custom subway tile backsplash with professional grout work",
-    image: "https://images.unsplash.com/photo-1556912998-c57cc6b63cd7?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600"
-  },
-  {
-    title: "Santa Monica Floor Tiling",
-    description: "Large format porcelain tile installation with precision cuts",
+    title: "Santa Monica Ceramic Flooring",
+    description: "Large format ceramic tile flooring with custom pattern layout",
     image: "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600"
   },
   {
-    title: "Hollywood Hills Master Bath",
-    description: "Contemporary design with walk-in shower and custom tile work",
-    image: "https://images.unsplash.com/photo-1620626011761-996317b8d101?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600"
+    title: "West LA Plumbing Upgrade",
+    description: "Complete residential plumbing system upgrade with new fixtures",
+    image: "https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600"
   },
   {
-    title: "Downtown LA Office Renovation",
-    description: "Commercial restroom renovation with ADA compliance",
+    title: "Hollywood Hills Emergency Repair",
+    description: "24-hour emergency pipe repair and water damage prevention",
+    image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600"
+  },
+  {
+    title: "Downtown LA Commercial Plumbing",
+    description: "Restaurant plumbing installation with commercial grade fixtures",
     image: "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600"
   },
   {
-    title: "Culver City Kitchen Remodel",
-    description: "Complete kitchen renovation with quartz countertops and tile backsplash",
-    image: "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600"
+    title: "Culver City Porcelain Tile",
+    description: "Porcelain tile flooring installation with moisture barrier protection",
+    image: "https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600"
   }
 ];
 
@@ -60,9 +60,9 @@ export default function Portfolio() {
           ref={ref}
           className="text-center mb-16"
         >
-          <h2 className="text-4xl font-bold text-darker-grey mb-4">Our Recent Projects</h2>
+          <h2 className="text-4xl font-bold text-darker-grey mb-4">Recent Plumbing & Tile Projects</h2>
           <p className="text-xl text-secondary-blue max-w-3xl mx-auto">
-            See the precision and quality that sets us apart. Every project showcases our commitment to excellence.
+            See our expert plumbing and tile flooring work across Los Angeles. Every project showcases our precision and quality craftsmanship.
           </p>
         </motion.div>
 

@@ -5,57 +5,57 @@ import { useScrollAnimation } from "@/hooks/useScrollAnimation";
 const services = [
   {
     icon: Wrench,
-    title: "Plumbing Services",
-    description: "Complete plumbing solutions for residential and commercial properties",
-    features: ["Emergency Repairs", "Pipe Installation", "Water Heater Service", "Drain Cleaning"],
+    title: "Residential Plumbing",
+    description: "Complete plumbing solutions for your home",
+    features: ["Emergency Repairs", "Pipe Installation", "Water Heater Service", "Drain Cleaning", "Leak Detection", "Fixture Installation"],
     image: "https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600",
     buttonText: "Learn More",
     buttonStyle: "bg-primary-blue hover:bg-blue-800"
   },
   {
-    icon: Grid3X3,
-    title: "Tile Installation",
-    description: "Expert tile installation for floors, walls, and backsplashes",
-    features: ["Ceramic & Porcelain", "Natural Stone", "Backsplashes", "Floor Tiling"],
-    image: "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600",
-    buttonText: "Learn More",
-    buttonStyle: "bg-primary-blue hover:bg-blue-800"
-  },
-  {
-    icon: Bath,
-    title: "Bathroom Renovation",
-    description: "Complete bathroom remodeling from design to completion",
-    features: ["Complete Remodels", "Fixture Installation", "Custom Showers", "Vanity Installation"],
-    image: "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600",
-    buttonText: "Learn More",
-    buttonStyle: "bg-primary-blue hover:bg-blue-800"
-  },
-  {
-    icon: ChefHat,
-    title: "Kitchen Remodeling",
-    description: "Transform your kitchen with professional remodeling services",
-    features: ["Cabinet Installation", "Countertop Installation", "Backsplash Design", "Plumbing Updates"],
-    image: "https://images.unsplash.com/photo-1556912998-c57cc6b63cd7?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600",
-    buttonText: "Learn More",
-    buttonStyle: "bg-primary-blue hover:bg-blue-800"
-  },
-  {
     icon: Building,
-    title: "Commercial Services",
-    description: "Professional commercial plumbing and renovation services",
-    features: ["Office Renovations", "Restaurant Plumbing", "Retail Spaces", "Maintenance Contracts"],
+    title: "Commercial Plumbing",
+    description: "Professional plumbing services for businesses",
+    features: ["Restaurant Plumbing", "Office Buildings", "Retail Spaces", "Maintenance Contracts", "Code Compliance", "Emergency Service"],
     image: "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600",
     buttonText: "Learn More",
     buttonStyle: "bg-primary-blue hover:bg-blue-800"
   },
   {
+    icon: Grid3X3,
+    title: "Ceramic & Porcelain Tile",
+    description: "Professional ceramic and porcelain tile flooring installation",
+    features: ["Floor Installation", "Precision Cutting", "Grout Work", "Pattern Layouts", "Moisture Barriers", "Quality Materials"],
+    image: "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600",
+    buttonText: "Learn More",
+    buttonStyle: "bg-primary-blue hover:bg-blue-800"
+  },
+  {
+    icon: Grid3X3,
+    title: "Natural Stone Flooring",
+    description: "Expert installation of marble, granite, and stone tile floors",
+    features: ["Marble Installation", "Granite Flooring", "Travertine Tile", "Slate Flooring", "Sealing & Protection", "Custom Patterns"],
+    image: "https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600",
+    buttonText: "Learn More",
+    buttonStyle: "bg-primary-blue hover:bg-blue-800"
+  },
+  {
     icon: Clock,
-    title: "Emergency Services",
+    title: "Emergency Plumbing",
     description: "24/7 emergency plumbing services when you need them most",
-    features: ["24/7 Availability", "Burst Pipe Repair", "Water Damage Prevention", "Same-Day Service"],
+    features: ["24/7 Availability", "Burst Pipe Repair", "Water Damage Prevention", "Same-Day Service", "Insurance Claims", "Emergency Shutoff"],
     image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600",
     buttonText: "Call Emergency Line",
     buttonStyle: "bg-red-600 hover:bg-red-700"
+  },
+  {
+    icon: Wrench,
+    title: "Tile Floor Repairs",
+    description: "Professional tile floor repair and maintenance services",
+    features: ["Cracked Tile Replacement", "Grout Repair", "Re-sealing", "Color Matching", "Preventive Maintenance", "Floor Restoration"],
+    image: "https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600",
+    buttonText: "Learn More",
+    buttonStyle: "bg-primary-blue hover:bg-blue-800"
   }
 ];
 
@@ -85,9 +85,9 @@ export default function Services() {
           ref={ref}
           className="text-center mb-16"
         >
-          <h2 className="text-4xl font-bold text-darker-grey mb-4">Our Expert Services</h2>
+          <h2 className="text-4xl font-bold text-darker-grey mb-4">Plumbing & Tile Flooring Services</h2>
           <p className="text-xl text-secondary-blue max-w-3xl mx-auto">
-            From complex plumbing installations to beautiful tile work, we deliver precision craftsmanship for every project
+            Expert plumbing services and professional tile flooring installation with precision craftsmanship
           </p>
         </motion.div>
 

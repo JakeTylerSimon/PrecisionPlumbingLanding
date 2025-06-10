@@ -35,7 +35,7 @@ export default function ServiceArea() {
         >
           <h2 className="text-4xl font-bold mb-4">Serving Greater Los Angeles</h2>
           <p className="text-xl text-blue-100 max-w-3xl mx-auto">
-            We proudly serve homeowners and businesses throughout Southern California with professional plumbing and tile services
+            We proudly serve homeowners and businesses throughout Southern California with professional plumbing services and tile flooring installation
           </p>
         </motion.div>
 

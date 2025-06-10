@@ -46,7 +46,7 @@ export default function Hero() {
           transition={{ duration: 0.8, delay: 0.2 }}
           className="text-xl md:text-2xl mb-8 font-light"
         >
-          Expert Construction Services in Greater Los Angeles
+          Expert Plumbing & Tile Flooring in Greater Los Angeles
         </motion.p>
         
         <motion.p
@@ -55,7 +55,7 @@ export default function Hero() {
           transition={{ duration: 0.8, delay: 0.4 }}
           className="text-lg mb-10 max-w-2xl mx-auto"
         >
-          Professional plumbing, tile installation, and renovation services. Licensed, insured, and trusted by Southern California homeowners for over 15 years.
+          Professional plumbing services and tile flooring installation. Licensed, insured, and trusted by Southern California homeowners for over 15 years.
         </motion.p>
         
         <motion.div
