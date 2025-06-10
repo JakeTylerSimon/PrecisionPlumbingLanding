@@ -24,17 +24,16 @@ npm run dev
 
 For Netlify deployment, the project is configured as a frontend-only application:
 
-1. **Build Command**: `npm run build:netlify`
+1. **Build Command**: `npx vite build --config vite.frontend.config.ts`
 2. **Publish Directory**: `dist`
 3. **Node Version**: 20
 
-### Build Script
+### Build Command
 
-Add this to your package.json scripts:
+The netlify.toml file is already configured with the correct build command:
+`npx vite build --config vite.frontend.config.ts`
 
-```json
-"build:netlify": "vite build --config vite.frontend.config.ts"
-```
+No additional scripts needed in package.json.
 
 ### Files for Netlify
 
