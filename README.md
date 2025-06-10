@@ -35,11 +35,14 @@ The netlify.toml file is already configured with the correct build command:
 
 No additional scripts needed in package.json.
 
-### Files for Netlify
+### Project Structure
 
-- `netlify.toml` - Netlify configuration
+All frontend files are now organized in the `client/` directory:
+
+- `client/index.html` - Main HTML file with SEO meta tags
+- `client/src/` - React components and application code
+- `client/public/` - Static assets including favicon
 - `vite.frontend.config.ts` - Production build configuration
-- `index.html` - Entry point
 
 ### Deploy to Netlify
 
