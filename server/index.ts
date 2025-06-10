@@ -7,7 +7,7 @@ const __dirname = dirname(__filename);
 
 console.log('Starting Vite development server...');
 
-const viteProcess = spawn('npx', ['vite', '--host', '0.0.0.0', '--port', '5000'], {
+const viteProcess = spawn('npx', ['vite', '--config', 'vite.dev.config.ts'], {
   cwd: join(__dirname, '..'),
   stdio: 'inherit'
 });
