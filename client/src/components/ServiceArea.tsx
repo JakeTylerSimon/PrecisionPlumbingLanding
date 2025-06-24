@@ -4,20 +4,20 @@ import { useScrollAnimation } from "@/hooks/useScrollAnimation";
 
 const serviceAreas = [
   {
-    title: "Los Angeles",
-    description: "Downtown, Hollywood, West LA"
+    title: "Los Angeles County",
+    description: "Downtown LA, Hollywood, Beverly Hills, Pasadena, Long Beach"
   },
   {
-    title: "Beverly Hills",
-    description: "West Hollywood, Century City"
+    title: "Orange County",
+    description: "Anaheim, Irvine, Santa Ana, Huntington Beach, Newport Beach"
   },
   {
-    title: "Santa Monica",
-    description: "Venice, Marina del Rey"
+    title: "San Diego County",
+    description: "San Diego, Oceanside, Escondido, Carlsbad, Chula Vista"
   },
   {
-    title: "Burbank & Glendale",
-    description: "North Hollywood, Pasadena"
+    title: "Inland Empire",
+    description: "Riverside, San Bernardino, Moreno Valley, Rancho Cucamonga"
   }
 ];
 
@@ -33,9 +33,9 @@ export default function ServiceArea() {
           ref={ref}
           className="text-center mb-12"
         >
-          <h2 className="text-4xl font-bold mb-4">Serving Greater Los Angeles</h2>
+          <h2 className="text-4xl font-bold mb-4">Serving Southern California</h2>
           <p className="text-xl text-blue-100 max-w-3xl mx-auto">
-            We proudly serve homeowners and businesses throughout Southern California with professional plumbing services and tile flooring installation
+            Commercial plumbing and tile services from Los Angeles to Orange County to San Diego. We serve businesses and industrial facilities throughout Southern California.
           </p>
         </motion.div>
 
@@ -61,9 +61,9 @@ export default function ServiceArea() {
           transition={{ delay: 0.5 }}
           className="text-center mt-12"
         >
-          <p className="text-lg text-blue-100 mb-6">Don't see your city listed? We serve the entire Greater LA region!</p>
+          <p className="text-lg text-blue-100 mb-6">Don't see your city listed? We serve the entire Southern California region!</p>
           <a
-            href="tel:+13235550123"
+            href="tel:+18885765557"
             className="btn-primary bg-white text-primary-blue px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-all inline-flex items-center gap-2"
           >
             <Phone size={20} />

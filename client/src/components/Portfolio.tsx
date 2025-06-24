@@ -3,34 +3,34 @@ import { useScrollAnimation } from "@/hooks/useScrollAnimation";
 
 const projects = [
   {
-    title: "Beverly Hills Marble Flooring",
-    description: "Luxury marble tile flooring installation with precision cutting and sealing",
-    image: "https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600"
+    title: "Downtown Hospital Complex",
+    description: "Medical-grade plumbing systems with sterile water lines and emergency shutoffs",
+    image: "https://images.unsplash.com/photo-1586773860418-d37222d8fce3?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600"
   },
   {
-    title: "Santa Monica Ceramic Flooring",
-    description: "Large format ceramic tile flooring with custom pattern layout",
-    image: "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600"
+    title: "Industrial Manufacturing Plant",
+    description: "High-pressure steam systems and chemical-resistant process piping",
+    image: "https://images.unsplash.com/photo-1581092160562-40aa08e78837?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600"
   },
   {
-    title: "West LA Plumbing Upgrade",
-    description: "Complete residential plumbing system upgrade with new fixtures",
-    image: "https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600"
+    title: "Commercial Kitchen Complex",
+    description: "Restaurant grease trap systems with commercial dishwasher connections",
+    image: "https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600"
   },
   {
-    title: "Hollywood Hills Emergency Repair",
-    description: "24-hour emergency pipe repair and water damage prevention",
-    image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600"
+    title: "Corporate Office Tower",
+    description: "Multi-floor plumbing systems for 40-story downtown office building",
+    image: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600"
   },
   {
-    title: "Downtown LA Commercial Plumbing",
-    description: "Restaurant plumbing installation with commercial grade fixtures",
-    image: "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600"
+    title: "Commercial Tile Installation",
+    description: "Heavy-duty anti-slip flooring for high-traffic retail and office spaces",
+    image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600"
   },
   {
-    title: "Culver City Porcelain Tile",
-    description: "Porcelain tile flooring installation with moisture barrier protection",
-    image: "https://images.unsplash.com/photo-1581858726788-75bc0f6a952d?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600"
+    title: "Emergency Response Project",
+    description: "24-hour emergency pipe repair at critical infrastructure facility",
+    image: "https://images.unsplash.com/photo-1621905251918-48416bd8575a?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600"
   }
 ];
 
@@ -60,9 +60,9 @@ export default function Portfolio() {
           ref={ref}
           className="text-center mb-16"
         >
-          <h2 className="text-4xl font-bold text-darker-grey mb-4">Recent Plumbing & Tile Projects</h2>
+          <h2 className="text-4xl font-bold text-darker-grey mb-4">Commercial & Industrial Projects</h2>
           <p className="text-xl text-secondary-blue max-w-3xl mx-auto">
-            See our expert plumbing and tile flooring work across Los Angeles. Every project showcases our precision and quality craftsmanship.
+            Large-scale commercial plumbing and tile installations for businesses, hospitals, and industrial facilities across Greater Los Angeles.
           </p>
         </motion.div>
 

@@ -46,7 +46,7 @@ export default function Navigation() {
             className="flex-shrink-0"
           >
             <h1 className="text-xl font-bold text-primary-blue">
-              Precision Plumbing & Tile
+              Precision Plumbing & Tile <span className="text-sm">inc</span>
             </h1>
           </motion.div>
 
@@ -71,12 +71,7 @@ export default function Navigation() {
               >
                 About
               </button>
-              <button
-                onClick={() => scrollToSection("portfolio")}
-                className="text-dark-grey hover:text-primary-blue transition-colors font-medium"
-              >
-                Portfolio
-              </button>
+
               <button
                 onClick={() => scrollToSection("contact")}
                 className="bg-primary-blue text-white px-4 py-2 rounded-lg hover:bg-blue-800 transition-colors font-medium"
@@ -126,12 +121,7 @@ export default function Navigation() {
               >
                 About
               </button>
-              <button
-                onClick={() => scrollToSection("portfolio")}
-                className="block w-full text-left px-3 py-2 text-dark-grey hover:text-primary-blue transition-colors font-medium"
-              >
-                Portfolio
-              </button>
+
               <button
                 onClick={() => scrollToSection("contact")}
                 className="block w-full text-left px-3 py-2 bg-primary-blue text-white rounded-lg hover:bg-blue-800 transition-colors font-medium mx-3"

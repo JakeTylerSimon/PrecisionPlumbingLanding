@@ -4,22 +4,22 @@ import { useScrollAnimation } from "@/hooks/useScrollAnimation";
 
 const testimonials = [
   {
-    name: "Sarah Martinez",
-    location: "Beverly Hills, CA",
-    initials: "SM",
-    review: "Precision Plumbing transformed our outdated bathroom into a stunning modern space. Their attention to detail and craftsmanship exceeded our expectations. Highly recommend!"
+    name: "Michael Chen",
+    location: "Facility Manager, Downtown Medical Center",
+    initials: "MC",
+    review: "Precision Commercial handled our hospital's emergency plumbing crisis with remarkable efficiency. Their medical-grade systems expertise and 24-hour response saved us from operational shutdown."
   },
   {
-    name: "David Thompson",
-    location: "Santa Monica, CA",
-    initials: "DT",
-    review: "Professional, reliable, and skilled. They handled our emergency plumbing issue quickly and efficiently. The team was courteous and left everything clean. Will use again!"
+    name: "Jennifer Walsh",
+    location: "Operations Director, Industrial Manufacturing",
+    initials: "JW",
+    review: "Outstanding work on our factory's steam system upgrade. The team understood our production requirements and completed the installation during our scheduled downtime. Professional and reliable."
   },
   {
-    name: "Lisa Rodriguez",
-    location: "West Hollywood, CA",
-    initials: "LR",
-    review: "Amazing work on our kitchen backsplash! The tile installation was flawless and they completed the project on time and within budget. True professionals."
+    name: "Robert Martinez",
+    location: "Restaurant Chain Owner",
+    initials: "RM",
+    review: "They've handled plumbing for all five of our restaurant locations. Their expertise with commercial kitchens, grease traps, and health code compliance is unmatched in Los Angeles."
   }
 ];
 

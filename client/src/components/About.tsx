@@ -5,23 +5,23 @@ import { useScrollAnimation } from "@/hooks/useScrollAnimation";
 const features = [
   {
     icon: IdCard,
-    title: "Licensed & Insured",
-    description: "Fully licensed contractor with comprehensive insurance coverage"
+    title: "Commercial Licensed",
+    description: "State-certified for large-scale commercial and industrial projects"
   },
   {
     icon: Clock,
-    title: "15+ Years Experience",
-    description: "Decades of expertise in plumbing and tile installation"
+    title: "37+ Years Commercial",
+    description: "Extensive experience with businesses, restaurants, industrial facilities"
   },
   {
     icon: Star,
-    title: "5-Star Reviews",
-    description: "Consistently rated as the top choice by our customers"
+    title: "Industry Leader",
+    description: "Trusted by major corporations and institutions across Southern California"
   },
   {
     icon: Shield,
-    title: "Warranty Guaranteed",
-    description: "All work backed by comprehensive warranty coverage"
+    title: "Bonded & Insured",
+    description: "Fully bonded and commercial insured"
   }
 ];
 
@@ -68,7 +68,7 @@ export default function About() {
               Why Choose <span className="text-primary-blue">Precision</span> Plumbing & Tile?
             </h2>
             <p className="text-lg text-secondary-blue mb-8">
-              With over 15 years of experience serving the Greater Los Angeles area, we specialize in professional plumbing services and tile flooring installation. We've built our reputation on delivering exceptional craftsmanship, reliable service, and complete customer satisfaction.
+              With over 37 years of experience in services in Southern California. We specialize in all commercial restaurant plumbing and tile. Our expert technicians have decades of experience installing restaurant equipment, plumbing, gas, and quarry tile.
             </p>
 
             <div className="grid sm:grid-cols-2 gap-6 mb-8">
@@ -91,20 +91,7 @@ export default function About() {
               ))}
             </div>
 
-            <div className="flex flex-col sm:flex-row gap-4">
-              <button
-                onClick={() => scrollToSection("contact")}
-                className="btn-primary bg-primary-blue text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-800 transition-all text-center"
-              >
-                Get Free Estimate
-              </button>
-              <button
-                onClick={() => scrollToSection("portfolio")}
-                className="border-2 border-primary-blue text-primary-blue px-6 py-3 rounded-lg font-semibold hover:bg-primary-blue hover:text-white transition-all text-center"
-              >
-                View Our Work
-              </button>
-            </div>
+
           </motion.div>
         </div>
       </div>

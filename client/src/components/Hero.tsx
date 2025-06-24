@@ -22,7 +22,7 @@ export default function Hero() {
       <div
         className="absolute inset-0 bg-cover bg-center bg-no-repeat"
         style={{
-          backgroundImage: `url('https://images.unsplash.com/photo-1584622650111-993a426fbf0a?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1920&h=1080')`,
+          backgroundImage: `url('https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1920&h=1080')`,
         }}
       />
       
@@ -37,17 +37,17 @@ export default function Hero() {
           transition={{ duration: 0.8 }}
           className="text-5xl md:text-7xl font-bold mb-6"
         >
-          Precision <span className="text-accent-blue">Plumbing</span> & Tile
+          <span className="text-accent-blue">Precision</span> Plumbing & Tile <span className="text-2xl">inc</span>
         </motion.h1>
         
-        <motion.p
+        <motion.h2
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.2 }}
-          className="text-xl md:text-2xl mb-8 font-light"
+          className="text-2xl md:text-3xl font-semibold mb-4"
         >
-          Expert Plumbing & Tile Flooring in Greater Los Angeles
-        </motion.p>
+          We are your Southern California restaurant specialist
+        </motion.h2>
         
         <motion.p
           initial={{ opacity: 0, y: 30 }}
@@ -55,7 +55,7 @@ export default function Hero() {
           transition={{ duration: 0.8, delay: 0.4 }}
           className="text-lg mb-10 max-w-2xl mx-auto"
         >
-          Professional plumbing services and tile flooring installation. Licensed, insured, and trusted by Southern California homeowners for over 15 years.
+          Specializing in after hours restaurant plumbing and tile repairs.
         </motion.p>
         
         <motion.div
@@ -64,19 +64,21 @@ export default function Hero() {
           transition={{ duration: 0.8, delay: 0.6 }}
           className="flex flex-col sm:flex-row gap-4 justify-center"
         >
+          <a
+            href="tel:+18885765557"
+            className="btn-primary bg-accent-blue text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-blue-600 transition-all inline-flex items-center gap-3 mr-4 mb-4"
+          >
+            <Phone size={24} />
+            Call Now: 888-576-5557
+          </a>
+
           <button
             onClick={() => scrollToSection("contact")}
-            className="btn-primary bg-accent-blue text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-blue-600 transition-all"
-          >
-            Get Free Estimate
-          </button>
-          <a
-            href="tel:+13235550123"
             className="bg-transparent border-2 border-white text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-white hover:text-primary-blue transition-all flex items-center justify-center gap-2"
           >
             <Phone size={20} />
-            Call Now
-          </a>
+            Emergency 24/7 Service
+          </button>
         </motion.div>
       </div>
 
