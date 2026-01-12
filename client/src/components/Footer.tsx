@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Phone, Mail, MapPin, Facebook, Instagram } from "lucide-react";
+import { Phone, Mail, MapPin } from "lucide-react";
 import { useScrollAnimation } from "@/hooks/useScrollAnimation";
 
 const services = [
@@ -21,11 +21,6 @@ const serviceAreas = [
   "Restaurant Districts",
   "Office Complexes",
   "Manufacturing Zones"
-];
-
-const socialLinks = [
-  { icon: Facebook, href: "#", label: "Facebook" },
-  { icon: Instagram, href: "#", label: "Instagram" }
 ];
 
 export default function Footer() {
@@ -60,18 +55,6 @@ export default function Footer() {
             <p className="text-gray-300 mb-4">
               With over 37 years of experience in services in Southern California. We specialize in all commercial restaurant plumbing and tile. Our expert technicians have decades of experience installing restaurant equipment, plumbing, gas, and quarry tile.
             </p>
-            <div className="flex space-x-4">
-              {socialLinks.map((social) => (
-                <a
-                  key={social.label}
-                  href={social.href}
-                  className="text-gray-300 hover:text-accent-blue transition-colors"
-                  aria-label={social.label}
-                >
-                  <social.icon className="h-5 w-5" />
-                </a>
-              ))}
-            </div>
           </div>
 
           {/* Services */}
@@ -132,7 +115,7 @@ export default function Footer() {
           transition={{ delay: 0.3 }}
           className="border-t border-gray-600 mt-8 pt-8 text-center text-gray-300"
         >
-          <p>&copy; 2024 Precision Plumbing and Tile inc. All rights reserved. | Licensed Contractor #123456 | Fully Bonded & Insured</p>
+          <p>&copy; 2026 Precision Plumbing and Tile inc. All rights reserved. | Licensed Contractor #974963 | Fully Bonded & Insured</p>
           <p className="mt-2 text-sm">
             Commercial plumbing and tile services throughout Southern California and surrounding areas.
           </p>

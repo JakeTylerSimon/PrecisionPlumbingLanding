@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import { IdCard, Clock, Star, Shield } from "lucide-react";
 import { useScrollAnimation } from "@/hooks/useScrollAnimation";
+import kitchenImage from "../assets/kitchenCartoon_1768201461983.png";
 
 const features = [
   {
@@ -52,8 +53,8 @@ export default function About() {
             ref={ref}
           >
             <img
-              src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600"
-              alt="Beautiful bathroom with tile flooring and plumbing work"
+              src={kitchenImage}
+              alt="Professional plumber working in restaurant kitchen"
               className="rounded-xl shadow-lg w-full"
               loading="lazy"
             />
